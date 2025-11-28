@@ -1,0 +1,16 @@
+# Build folders
+build/
+release/
+
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data
+data/tasks.txt
